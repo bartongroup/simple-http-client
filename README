@@ -1,0 +1,20 @@
+This is 'simple-http-client' - a mockable java2script compatible implementation of the 
+java httpclient interface.
+
+It was developed by Mateusz Warowny and the Barton Group at U. Dundee, Scotland, UK
+for use with https://github.com/bartongroup/slivka-java-client & https://www.jalview.org
+
+You need a working gradle installation and JDK to build and test this library.
+
+Publish a release after updating the version in build.gradle with
+```
+gradle jar
+```
+
+Run tests with
+```
+gradle test
+```
+
+
+
